@@ -43,3 +43,11 @@ SQL, Python, Jupyter Notebook, Power BI.
 - Open the `.pbix` file in Power BI Desktop to explore the dashboard.
 - Refer to the PDF report and presentation for the communicated analysis.
 
+
+## Dashboard preview
+
+![Overview of customer counts, purchase amounts and subscriptions from the source CSV](previews/customer-shopping-overview.png)
+
+The preview is calculated directly from the checked-in dataset. Open the [interactive Power BI report](customer_behavior_dashboard.pbix) in Power BI Desktop for its original visuals and filters.
+
+Run `python build_preview_data.py`, followed by `powershell -File render_preview.ps1`, to recreate the static preview on Windows.

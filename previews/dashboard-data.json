@@ -1,0 +1,57 @@
+{
+  "title": "Customer shopping behavior",
+  "subtitle": "Portfolio data preview · customer shopping dataset",
+  "cards": [
+    [
+      "Customers",
+      "3,900"
+    ],
+    [
+      "Purchase amount",
+      "USD 233,081"
+    ],
+    [
+      "Subscribed",
+      "27.0%"
+    ]
+  ],
+  "panels": [
+    {
+      "title": "Purchase amount by category",
+      "suffix": " USD",
+      "rows": [
+        [
+          "Clothing",
+          104264.0
+        ],
+        [
+          "Accessories",
+          74200.0
+        ],
+        [
+          "Footwear",
+          36093.0
+        ],
+        [
+          "Outerwear",
+          18524.0
+        ]
+      ]
+    },
+    {
+      "title": "Customers by subscription status",
+      "suffix": "",
+      "rows": [
+        [
+          "No",
+          2847
+        ],
+        [
+          "Yes",
+          1053
+        ]
+      ]
+    }
+  ],
+  "note": "Values are calculated from the repository CSV. Power BI workbook available separately."
+}
