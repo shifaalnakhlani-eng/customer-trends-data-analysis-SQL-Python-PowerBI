@@ -44,7 +44,13 @@ SQL, Python, Jupyter Notebook, Power BI.
 - Refer to the PDF report and presentation for the communicated analysis.
 
 
-## Dashboard preview
+## Power BI Desktop screenshot
+
+![Original Customer Behavior Dashboard open in Power BI Desktop](previews/customer-shopping-powerbi.png)
+
+This screenshot shows the original report as saved, with subscription, category, and age-group visuals.
+
+## Dataset-derived preview
 
 ![Overview of customer counts, purchase amounts and subscriptions from the source CSV](previews/customer-shopping-overview.png)
 
