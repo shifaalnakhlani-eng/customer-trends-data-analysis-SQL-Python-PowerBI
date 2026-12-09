@@ -1,0 +1,11 @@
+{
+    "private":  true,
+    "name":  "customer-shopping-analysis",
+    "dependencies":  {
+                         "@electric-sql/pglite":  "0.6.2"
+                     },
+    "type":  "module",
+    "scripts":  {
+                    "analysis":  "node run_customer_queries.mjs"
+                }
+}

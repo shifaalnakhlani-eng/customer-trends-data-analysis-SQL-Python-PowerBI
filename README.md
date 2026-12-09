@@ -38,7 +38,7 @@ SQL, Python, Jupyter Notebook, Power BI.
 
 ## Getting started
 
-- Open the notebook in Jupyter Notebook or JupyterLab.
+- Install pandas and open the notebook in Jupyter Notebook or JupyterLab. All cells run with the source CSV and an in-memory SQLite check.
 - Run the SQL statements in a PostgreSQL-compatible SQL environment (the queries use PostgreSQL-style casting).
 - Open the `.pbix` file in Power BI Desktop to explore the dashboard.
 - Refer to the PDF report and presentation for the communicated analysis.
@@ -57,3 +57,7 @@ This screenshot shows the original report as saved, with subscription, category,
 The preview is calculated directly from the checked-in dataset. Open the [interactive Power BI report](customer_behavior_dashboard.pbix) in Power BI Desktop for its original visuals and filters.
 
 Run `python build_preview_data.py`, followed by `powershell -File render_preview.ps1`, to recreate the static preview on Windows.
+
+## Verify the PostgreSQL analysis
+
+Install pandas for Python. Run `npm install` and `npm run analysis` from the repository root. The runner prepares the checked-in CSV, executes the ten queries in isolated PostgreSQL and checks customer and purchase totals. Set `PYTHON_EXECUTABLE` to use a specific Python installation. See [verified SQL results](verified-query-results.json).

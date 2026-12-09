@@ -1,0 +1,3548 @@
+[
+  [
+    {
+      "gender": "Female",
+      "revenue": "75191"
+    },
+    {
+      "gender": "Male",
+      "revenue": "157890"
+    }
+  ],
+  [
+    {
+      "customer_id": 2,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 3,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 4,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 7,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 9,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 12,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 13,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 16,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 20,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 22,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 24,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 29,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 32,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 33,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 35,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 37,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 40,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 41,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 43,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 44,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 55,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 57,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 58,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 60,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 62,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 64,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 65,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 67,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 70,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 74,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 76,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 79,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 80,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 81,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 82,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 86,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 90,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 92,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 93,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 94,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 95,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 96,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 97,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 98,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 99,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 101,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 102,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 103,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 104,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 106,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 108,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 109,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 110,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 112,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 113,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 115,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 116,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 117,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 120,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 121,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 122,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 124,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 125,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 128,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 130,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 134,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 135,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 136,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 137,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 140,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 146,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 148,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 149,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 150,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 151,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 153,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 155,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 156,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 158,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 159,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 163,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 164,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 165,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 166,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 169,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 173,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 176,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 177,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 181,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 182,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 183,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 188,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 190,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 191,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 192,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 194,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 195,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 197,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 198,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 200,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 201,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 205,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 206,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 208,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 210,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 212,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 213,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 214,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 216,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 217,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 220,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 222,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 223,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 225,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 227,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 228,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 229,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 231,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 234,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 236,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 237,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 238,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 242,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 243,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 244,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 247,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 248,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 249,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 254,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 259,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 262,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 265,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 267,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 272,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 276,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 279,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 280,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 281,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 282,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 283,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 289,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 290,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 293,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 297,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 300,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 301,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 302,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 304,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 305,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 311,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 313,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 314,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 318,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 319,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 320,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 321,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 323,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 324,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 325,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 326,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 332,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 333,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 334,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 336,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 337,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 339,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 345,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 350,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 351,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 352,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 353,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 354,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 355,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 357,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 360,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 362,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 363,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 364,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 365,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 366,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 372,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 373,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 375,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 379,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 381,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 383,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 384,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 386,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 388,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 389,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 391,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 392,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 1020,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 393,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 394,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 396,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 397,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 399,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 401,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 402,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 403,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 405,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 406,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 408,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 409,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 413,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 414,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 415,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 418,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 419,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 420,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 426,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 427,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 428,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 429,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 430,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 432,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 433,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 434,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 441,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 442,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 443,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 444,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 447,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 448,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 455,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 456,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 457,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 458,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 459,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 461,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 462,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 463,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 464,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 466,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 471,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 472,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 475,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 476,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 477,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 480,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 481,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 482,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 484,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 485,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 487,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 488,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 490,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 492,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 493,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 495,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 497,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 499,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 500,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 506,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 510,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 511,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 514,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 515,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 516,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 519,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 521,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 523,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 529,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 530,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 533,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 534,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 535,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 537,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 543,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 544,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 545,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 547,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 549,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 551,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 552,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 553,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 557,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 558,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 559,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 562,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 563,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 564,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 567,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 569,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 571,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 572,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 573,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 574,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 575,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 576,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 577,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 579,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 581,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 582,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 583,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 584,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 585,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 588,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 589,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 590,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 595,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 596,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 598,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 599,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 601,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 605,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 607,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 611,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 615,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 616,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 617,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 619,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 621,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 623,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 624,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 625,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 626,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 627,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 629,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 630,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 631,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 632,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 635,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 641,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 642,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 645,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 648,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 650,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 654,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 658,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 661,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 662,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 663,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 664,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 665,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 668,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 669,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 670,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 674,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 676,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 677,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 678,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 679,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 680,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 685,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 686,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 690,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 691,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 693,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 696,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 698,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 701,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 702,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 703,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 704,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 705,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 706,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 710,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 711,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 712,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 713,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 714,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 715,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 716,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 718,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 721,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 725,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 726,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 727,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 728,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 729,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 735,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 741,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 742,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 744,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 745,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 746,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 748,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 750,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 751,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 752,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 753,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 757,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 759,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 762,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 766,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 768,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 769,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 770,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 772,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 774,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 777,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 780,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 1021,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 784,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 785,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 786,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 788,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 790,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 797,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 798,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 808,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 809,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 810,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 811,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 815,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 816,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 819,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 825,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 826,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 827,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 829,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 831,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 832,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 833,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 834,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 835,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 837,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 842,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 843,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 844,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 847,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 849,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 850,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 852,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 853,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 856,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 858,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 860,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 861,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 862,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 863,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 867,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 869,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 871,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 874,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 875,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 878,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 879,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 880,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 881,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 882,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 885,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 886,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 889,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 890,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 893,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 895,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 896,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 898,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 899,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 901,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 902,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 905,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 906,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 909,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 912,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 915,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 918,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 920,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 921,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 923,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 925,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 926,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 927,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 928,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 930,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 931,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 934,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 937,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 939,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 940,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 943,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 944,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 945,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 949,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 953,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 955,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 956,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 957,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 960,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 962,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 963,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 964,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 969,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 971,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 972,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 973,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 974,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 975,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 977,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 981,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 983,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 985,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 986,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 987,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 989,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 991,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 992,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 993,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 994,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 995,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 996,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 997,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 999,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1002,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 1004,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1005,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 1006,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 1007,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1008,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1009,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 1014,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 1015,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1019,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 1024,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 1025,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 1026,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 1027,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 1028,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1031,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 1036,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 1039,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 1043,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1044,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 1046,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 1049,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 1051,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1054,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 1055,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 1057,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1062,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1063,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1067,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 1069,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 1070,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 1071,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1072,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 1073,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1074,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 1075,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 1077,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 1083,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 1084,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1086,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 1087,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1088,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 1090,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 1092,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1099,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 1100,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1102,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 1103,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1106,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1107,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 1108,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1110,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1111,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 1112,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 1113,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 1114,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1117,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 1118,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 1119,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 1121,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 1123,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1124,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 1126,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1130,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 1132,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1133,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 1135,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 1136,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1137,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1138,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 1143,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 1146,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 1149,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 1152,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 1155,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 1158,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 1159,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 1163,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1165,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 1166,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1168,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1169,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 1170,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 1171,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1173,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1174,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 1176,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 1177,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1182,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 1185,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1186,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1187,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1188,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 1190,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1192,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 1196,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 1197,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 1198,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1200,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 1202,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 1204,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 1205,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 1206,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 1208,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1209,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 1210,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1211,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 1212,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 1213,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 1215,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 1218,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 1219,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 1221,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1222,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 1223,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 1226,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1227,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 1231,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1232,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 1234,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1235,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 1237,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1238,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1239,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 1241,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 1245,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 1247,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 1248,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 1252,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 1256,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1258,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 1259,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 1260,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1261,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1263,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1264,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 1265,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1266,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 1268,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1269,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 1271,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 1273,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1275,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1277,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1278,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1279,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 1281,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 1282,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 1283,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1284,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 1285,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1286,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 1289,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1292,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1293,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 1294,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 1295,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1296,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 1298,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 1299,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 1301,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 1305,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 1312,
+      "purchase_amount": "87"
+    },
+    {
+      "customer_id": 1313,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 1315,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 1316,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1319,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1322,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 1323,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 1324,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1325,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 1326,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1329,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1330,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 1331,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 1332,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 1333,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 1334,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 1337,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 1338,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 1341,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 1347,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 1348,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 1351,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 1353,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 1354,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1356,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 1357,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 1358,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 1360,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1364,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1365,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1366,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 1368,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 1370,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1371,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 1372,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1373,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 1375,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1377,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 1380,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1382,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 1385,
+      "purchase_amount": "96"
+    },
+    {
+      "customer_id": 1386,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1388,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 1390,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 1398,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 1400,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 1406,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 1408,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 1411,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1413,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 1414,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 1416,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1419,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1420,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1422,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 1424,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 1428,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1429,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1432,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 1434,
+      "purchase_amount": "60"
+    },
+    {
+      "customer_id": 1435,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1436,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 1437,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1438,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1441,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 1443,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1449,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 1454,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1456,
+      "purchase_amount": "79"
+    },
+    {
+      "customer_id": 1457,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 1461,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 1462,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 1463,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1465,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1466,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 1467,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 1470,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 1472,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 1474,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 1475,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 1476,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 1480,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 1481,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 1483,
+      "purchase_amount": "67"
+    },
+    {
+      "customer_id": 1484,
+      "purchase_amount": "61"
+    },
+    {
+      "customer_id": 1487,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1495,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 1497,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 1500,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 1501,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 1503,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 1505,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1508,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 1509,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 1512,
+      "purchase_amount": "91"
+    },
+    {
+      "customer_id": 1515,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1516,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1517,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1519,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1520,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1521,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 1523,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 1524,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 1525,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 1528,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1529,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1530,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 1532,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1535,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 1536,
+      "purchase_amount": "74"
+    },
+    {
+      "customer_id": 1537,
+      "purchase_amount": "82"
+    },
+    {
+      "customer_id": 1538,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 1539,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 1541,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 1542,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 1544,
+      "purchase_amount": "89"
+    },
+    {
+      "customer_id": 1559,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1560,
+      "purchase_amount": "94"
+    },
+    {
+      "customer_id": 1561,
+      "purchase_amount": "84"
+    },
+    {
+      "customer_id": 1563,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1566,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1567,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 1569,
+      "purchase_amount": "76"
+    },
+    {
+      "customer_id": 1570,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 1572,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 1573,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1577,
+      "purchase_amount": "75"
+    },
+    {
+      "customer_id": 1579,
+      "purchase_amount": "97"
+    },
+    {
+      "customer_id": 1580,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1581,
+      "purchase_amount": "71"
+    },
+    {
+      "customer_id": 1582,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 1584,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1585,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 1587,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 1588,
+      "purchase_amount": "99"
+    },
+    {
+      "customer_id": 1590,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 1591,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1592,
+      "purchase_amount": "100"
+    },
+    {
+      "customer_id": 1593,
+      "purchase_amount": "83"
+    },
+    {
+      "customer_id": 1594,
+      "purchase_amount": "95"
+    },
+    {
+      "customer_id": 1599,
+      "purchase_amount": "85"
+    },
+    {
+      "customer_id": 1604,
+      "purchase_amount": "98"
+    },
+    {
+      "customer_id": 1605,
+      "purchase_amount": "92"
+    },
+    {
+      "customer_id": 1608,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 1610,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1613,
+      "purchase_amount": "68"
+    },
+    {
+      "customer_id": 1616,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1618,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1619,
+      "purchase_amount": "72"
+    },
+    {
+      "customer_id": 1620,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 1629,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1630,
+      "purchase_amount": "88"
+    },
+    {
+      "customer_id": 1634,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1640,
+      "purchase_amount": "65"
+    },
+    {
+      "customer_id": 1643,
+      "purchase_amount": "70"
+    },
+    {
+      "customer_id": 1644,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 1645,
+      "purchase_amount": "90"
+    },
+    {
+      "customer_id": 1647,
+      "purchase_amount": "77"
+    },
+    {
+      "customer_id": 1648,
+      "purchase_amount": "78"
+    },
+    {
+      "customer_id": 1649,
+      "purchase_amount": "69"
+    },
+    {
+      "customer_id": 1650,
+      "purchase_amount": "63"
+    },
+    {
+      "customer_id": 1652,
+      "purchase_amount": "80"
+    },
+    {
+      "customer_id": 1654,
+      "purchase_amount": "93"
+    },
+    {
+      "customer_id": 1656,
+      "purchase_amount": "81"
+    },
+    {
+      "customer_id": 1659,
+      "purchase_amount": "66"
+    },
+    {
+      "customer_id": 1662,
+      "purchase_amount": "86"
+    },
+    {
+      "customer_id": 1667,
+      "purchase_amount": "64"
+    },
+    {
+      "customer_id": 1671,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1673,
+      "purchase_amount": "73"
+    },
+    {
+      "customer_id": 1674,
+      "purchase_amount": "62"
+    },
+    {
+      "customer_id": 1676,
+      "purchase_amount": "90"
+    }
+  ],
+  [
+    {
+      "item_purchased": "Gloves",
+      "Average Product Rating": "3.86"
+    },
+    {
+      "item_purchased": "Sandals",
+      "Average Product Rating": "3.84"
+    },
+    {
+      "item_purchased": "Boots",
+      "Average Product Rating": "3.82"
+    },
+    {
+      "item_purchased": "Hat",
+      "Average Product Rating": "3.80"
+    },
+    {
+      "item_purchased": "Skirt",
+      "Average Product Rating": "3.79"
+    }
+  ],
+  [
+    {
+      "shipping_type": "Express",
+      "round": "60.48"
+    },
+    {
+      "shipping_type": "Standard",
+      "round": "58.46"
+    }
+  ],
+  [
+    {
+      "subscription_status": "Yes",
+      "total_customers": 1053,
+      "avg_spend": "59.49",
+      "total_revenue": "62645.00"
+    },
+    {
+      "subscription_status": "No",
+      "total_customers": 2847,
+      "avg_spend": "59.87",
+      "total_revenue": "170436.00"
+    }
+  ],
+  [
+    {
+      "item_purchased": "Hat",
+      "discount_rate": "50.00"
+    },
+    {
+      "item_purchased": "Sneakers",
+      "discount_rate": "49.66"
+    },
+    {
+      "item_purchased": "Coat",
+      "discount_rate": "49.07"
+    },
+    {
+      "item_purchased": "Sweater",
+      "discount_rate": "48.17"
+    },
+    {
+      "item_purchased": "Pants",
+      "discount_rate": "47.37"
+    }
+  ],
+  [
+    {
+      "customer_segment": "New",
+      "Number of Customers": 83
+    },
+    {
+      "customer_segment": "Returning",
+      "Number of Customers": 701
+    },
+    {
+      "customer_segment": "Loyal",
+      "Number of Customers": 3116
+    }
+  ],
+  [
+    {
+      "item_rank": 1,
+      "category": "Accessories",
+      "item_purchased": "Jewelry",
+      "total_orders": 171
+    },
+    {
+      "item_rank": 2,
+      "category": "Accessories",
+      "item_purchased": "Belt",
+      "total_orders": 161
+    },
+    {
+      "item_rank": 3,
+      "category": "Accessories",
+      "item_purchased": "Sunglasses",
+      "total_orders": 161
+    },
+    {
+      "item_rank": 1,
+      "category": "Clothing",
+      "item_purchased": "Blouse",
+      "total_orders": 171
+    },
+    {
+      "item_rank": 2,
+      "category": "Clothing",
+      "item_purchased": "Pants",
+      "total_orders": 171
+    },
+    {
+      "item_rank": 3,
+      "category": "Clothing",
+      "item_purchased": "Shirt",
+      "total_orders": 169
+    },
+    {
+      "item_rank": 1,
+      "category": "Footwear",
+      "item_purchased": "Sandals",
+      "total_orders": 160
+    },
+    {
+      "item_rank": 2,
+      "category": "Footwear",
+      "item_purchased": "Shoes",
+      "total_orders": 150
+    },
+    {
+      "item_rank": 3,
+      "category": "Footwear",
+      "item_purchased": "Sneakers",
+      "total_orders": 145
+    },
+    {
+      "item_rank": 1,
+      "category": "Outerwear",
+      "item_purchased": "Jacket",
+      "total_orders": 163
+    },
+    {
+      "item_rank": 2,
+      "category": "Outerwear",
+      "item_purchased": "Coat",
+      "total_orders": 161
+    }
+  ],
+  [
+    {
+      "subscription_status": "No",
+      "repeat_buyers": 2518
+    },
+    {
+      "subscription_status": "Yes",
+      "repeat_buyers": 958
+    }
+  ],
+  [
+    {
+      "age_group": "Young Adult",
+      "total_revenue": "62143"
+    },
+    {
+      "age_group": "Middle-aged",
+      "total_revenue": "59197"
+    },
+    {
+      "age_group": "Adult",
+      "total_revenue": "55978"
+    },
+    {
+      "age_group": "Senior",
+      "total_revenue": "55763"
+    }
+  ]
+]
